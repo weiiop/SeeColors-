@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>See Colors</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f4f0;
+    color: #242424;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* FIRST SCREEN */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: clamp(55px, 12vw, 115px);
+    font-weight: 500;
+    letter-spacing: -7px;
+}
+
+.hero p {
+    margin-top: 15px;
+    color: #888;
+    font-size: 15px;
+}
+
+.cover {
+    width: min(500px, 85vw);
+    aspect-ratio: 1;
+    margin-top: 45px;
+    background: #ddd;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.scroll {
+    margin-top: 35px;
+    color: #999;
+    font-size: 12px;
+}
+
+/* COMPUTER SECTION */
+
+.computer-section {
+    min-height: 100vh;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.computer-section h2 {
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 65px;
+}
+
+/* MONOBLOCK */
+
+.computer {
+    width: min(750px, 90vw);
+    position: relative;
+}
+
+.monitor {
+    background: #dededb;
+    padding: 16px;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px #00000018;
+}
+
+.screen {
+    background: #171717;
+    aspect-ratio: 16 / 10;
+    border-radius: 7px;
+    overflow: hidden;
+    position: relative;
+}
+
+.youtube {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.chin {
+    height: 24px;
+    background: #dededb;
+}
+
+.stand {
+    width: 130px;
+    height: 65px;
+    background: linear-gradient(90deg, #c8c8c5, #eeeeeb, #c8c8c5);
+    margin: auto;
+}
+
+.base {
+    width: 230px;
+    height: 13px;
+    background: #d0d0cd;
+    border-radius: 50%;
+    margin: auto;
+}
+
+/* KEYBOARD */
+
+.keyboard {
+    width: min(370px, 75vw);
+    height: 35px;
+    background: #dededb;
+    border-radius: 7px;
+    margin: 35px auto 0;
+    box-shadow: 0 5px 12px #00000015;
+    position: relative;
+}
+
+.keyboard::after {
+    content: "";
+    position: absolute;
+    inset: 5px 12px;
+    background: repeating-linear-gradient(
+        90deg,
+        #aaa 0px,
+        #aaa 2px,
+        transparent 2px,
+        transparent 15px
+    );
+    opacity: .5;
+}
+
+/* MOUSE */
+
+.mouse {
+    width: 35px;
+    height: 55px;
+    background: #dededb;
+    border-radius: 50% 50% 45% 45%;
+    position: absolute;
+    right: 4%;
+    bottom: -30px;
+    box-shadow: 0 5px 12px #00000015;
+}
+
+.caption {
+    margin-top: 65px;
+    color: #999;
+    font-size: 13px;
+    text-align: center;
+}
+
+footer {
+    padding: 40px;
+    text-align: center;
+    color: #aaa;
+    font-size: 12px;
+}
+
+@media(max-width: 500px) {
+    .hero h1 {
+        letter-spacing: -3px;
+    }
+
+    .computer-section h2 {
+        font-size: 25px;
+    }
+
+    .monitor {
+        padding: 9px;
+        border-radius: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+    <h1>See Colors</h1>
+    <p>A little piece of music.</p>
+
+    <div class="cover">
+        <!-- Замени window.jpg на фотографию своего окна -->
+        <img src="window.jpg" alt="See Colors cover">
+    </div>
+
+    <div class="scroll">SCROLL DOWN ↓</div>
+
+</section>
+
+<section class="computer-section">
+
+    <h2>Listen to the song.</h2>
+
+    <div class="computer">
+
+        <div class="monitor">
+
+            <div class="screen">
+
+                <!-- ВСТАВЬ ID СВОЕГО YOUTUBE ВИДЕО -->
+                <iframe
+                    class="youtube"
+                    src="https://youtu.be/OZOftl94cQQ"
+                    title="See Colors"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+
+            </div>
+
+            <div class="chin"></div>
+
+        </div>
+
+        <div class="stand"></div>
+        <div class="base"></div>
+
+        <div class="keyboard"></div>
+        <div class="mouse"></div>
+
+    </div>
+
+    <div class="caption">
+        See Colors — listen on YouTube.
+    </div>
+
+</section>
+
+<footer>
+    See Colors · 2026
+</footer>
+
+</body>
+</html>
